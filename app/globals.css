@@ -1,26 +1,42 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html, body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #ffffff;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+section {
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+::selection {
+  background: #4f46e5;
+  color: white;
+}
+.hover\:rotateX-6:hover {
+  transform: rotateX(6deg);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.hover\:rotateY-6:hover {
+  transform: rotateY(6deg);
+}
+.glow-indigo:hover {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.6),
+              0 0 40px rgba(99, 102, 241, 0.4);
+}
+
+.glow-yellow:hover {
+  box-shadow: 0 0 20px rgba(234, 179, 8, 0.6),
+              0 0 40px rgba(234, 179, 8, 0.4);
+}
+
+.glow-blue:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6),
+              0 0 40px rgba(59, 130, 246, 0.4);
 }
